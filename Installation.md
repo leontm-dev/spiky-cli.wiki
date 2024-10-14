@@ -8,20 +8,20 @@
 
 1. Create a project
 
-`mkdir new-project-name`
+  `mkdir new-project-name`
 
-`cd new-project-name`
+  `cd new-project-name`
 
 2. Create a package.json
 
-`npm init -y`
+  `npm init -y`
 
 3. Install spiky-cli
 
-with npm...
+  with npm...
 
-`npm i spiky-cli`
+  `npm i spiky-cli`
 
-with yarn...
+  with yarn...
 
-`yarn add spiky-cli`
+  `yarn add spiky-cli`
