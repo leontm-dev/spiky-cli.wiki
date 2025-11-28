@@ -28,4 +28,4 @@
 
 ### (4. If spiky.js is not installed)
 
-The application is able to transpile any TypeScript Code into Python, but usually it should be used with blocks from [spiky.js](https://npmjs.org/packages/spiky.js). The package should be installed automatically, but sometimes it is not installed properly. Then you have to manually import it.
+The application is able to transpile any TypeScript Code into Python, but usually it should be used with blocks from [spiky.js](https://npmjs.org/package/spiky.js). The package should be installed automatically, but sometimes it is not installed properly. Then you have to manually import it.
