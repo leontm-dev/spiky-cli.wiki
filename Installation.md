@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- You need node.js. The LTS version of the node fulfills the minimum requirements. (Get node here: [nodejs.org](https://nodejs.org)
+- You need node.js. The LTS version of the node fulfills the minimum requirements. (Get node here: [nodejs.org](https://nodejs.org))
 
 ## Install the package
 
